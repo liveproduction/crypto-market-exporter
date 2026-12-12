@@ -1,0 +1,1005 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-12T05:18:29.701Z",
+  "status": "complete",
+  "source": "BINANCE_PUBLIC_SPOT",
+  "part_target_bytes": 3500000,
+  "datasets": {
+    "1d": {
+      "history_days": 1826,
+      "symbols_count": 48,
+      "rows": 64010,
+      "history_start": "2021-12-12T00:00:00.000Z",
+      "history_end": "2026-12-11T23:59:59.999Z",
+      "requested_history_start": "2021-12-12T00:00:00.000Z",
+      "requested_history_end": "2026-12-11T23:59:59.999Z",
+      "parts_count": 6,
+      "parts": [
+        {
+          "part": 1,
+          "filename": "1d-part-001.txt",
+          "bytes": 3280348,
+          "rows": 11926,
+          "symbols_count": 9,
+          "symbols": [
+            "AAVEUSDT",
+            "ADAUSDT",
+            "AEROUSDT",
+            "AIXBTUSDT",
+            "ALGOUSDT",
+            "APTUSDT",
+            "ASTERUSDT",
+            "AVAXUSDT",
+            "BNBUSDT"
+          ],
+          "sha256": "6205172e97eb0b40ea9305e800bee0517b39095ae4607df768e3193a14390b2a",
+          "oversized": false
+        },
+        {
+          "part": 2,
+          "filename": "1d-part-002.txt",
+          "bytes": 3316747,
+          "rows": 11908,
+          "symbols_count": 8,
+          "symbols": [
+            "BONKUSDT",
+            "BTCUSDT",
+            "CAKEUSDT",
+            "COOKIEUSDT",
+            "DOGEUSDT",
+            "ENAUSDT",
+            "ETHUSDT",
+            "FETUSDT"
+          ],
+          "sha256": "bd1331299a4cd1c555406fdbf9ae8ef03991a4cc1c08f12159d69cb54c85c90f",
+          "oversized": false
+        },
+        {
+          "part": 3,
+          "filename": "1d-part-003.txt",
+          "bytes": 3315187,
+          "rows": 12224,
+          "symbols_count": 8,
+          "symbols": [
+            "GMXUSDT",
+            "HBARUSDT",
+            "HEIUSDT",
+            "ICPUSDT",
+            "INJUSDT",
+            "JUPUSDT",
+            "LDOUSDT",
+            "LINKUSDT"
+          ],
+          "sha256": "5fc3d48b4df95b489f543875ea5bfb6692471f42ba0d3bf004e2f999a654b862",
+          "oversized": false
+        },
+        {
+          "part": 4,
+          "filename": "1d-part-004.txt",
+          "bytes": 3347326,
+          "rows": 12237,
+          "symbols_count": 11,
+          "symbols": [
+            "LTCUSDT",
+            "METUSDT",
+            "MORPHOUSDT",
+            "NEARUSDT",
+            "ORCAUSDT",
+            "PENGUUSDT",
+            "PEPEUSDT",
+            "PUMPUSDT",
+            "RAYUSDT",
+            "RENDERUSDT",
+            "SOLUSDT"
+          ],
+          "sha256": "23105b8afcbb0113e551e15b8b1785f310880e64d41b5955604046e8767147c3",
+          "oversized": false
+        },
+        {
+          "part": 5,
+          "filename": "1d-part-005.txt",
+          "bytes": 3295623,
+          "rows": 12063,
+          "symbols_count": 10,
+          "symbols": [
+            "STXUSDT",
+            "SUIUSDT",
+            "SUSDT",
+            "SYNUSDT",
+            "SYRUPUSDT",
+            "TAOUSDT",
+            "TRXUSDT",
+            "VIRTUALUSDT",
+            "WIFUSDT",
+            "XLMUSDT"
+          ],
+          "sha256": "169f51a35a236349d7ab0a68bdb3c0d14f53622dd7da978f17113f03837e3c68",
+          "oversized": false
+        },
+        {
+          "part": 6,
+          "filename": "1d-part-006.txt",
+          "bytes": 1005680,
+          "rows": 3652,
+          "symbols_count": 2,
+          "symbols": [
+            "XRPUSDT",
+            "ZECUSDT"
+          ],
+          "sha256": "18ce9d474ce9c50863b273f8792dae880e595c9bcb4d7eca626b218b64282d24",
+          "oversized": false
+        }
+      ],
+      "requested_symbols": [
+        "AAVEUSDT",
+        "ADAUSDT",
+        "AEROUSDT",
+        "AIXBTUSDT",
+        "ALGOUSDT",
+        "APTUSDT",
+        "ASTERUSDT",
+        "AVAXUSDT",
+        "BNBUSDT",
+        "BONKUSDT",
+        "BTCUSDT",
+        "CAKEUSDT",
+        "COOKIEUSDT",
+        "DOGEUSDT",
+        "ENAUSDT",
+        "ETHUSDT",
+        "FETUSDT",
+        "GMXUSDT",
+        "HBARUSDT",
+        "HEIUSDT",
+        "ICPUSDT",
+        "INJUSDT",
+        "JUPUSDT",
+        "LDOUSDT",
+        "LINKUSDT",
+        "LTCUSDT",
+        "METUSDT",
+        "MORPHOUSDT",
+        "NEARUSDT",
+        "ORCAUSDT",
+        "PENGUUSDT",
+        "PEPEUSDT",
+        "PUMPUSDT",
+        "RAYUSDT",
+        "RENDERUSDT",
+        "SOLUSDT",
+        "STXUSDT",
+        "SUIUSDT",
+        "SUSDT",
+        "SYNUSDT",
+        "SYRUPUSDT",
+        "TAOUSDT",
+        "TRXUSDT",
+        "VIRTUALUSDT",
+        "WIFUSDT",
+        "XLMUSDT",
+        "XRPUSDT",
+        "ZECUSDT"
+      ],
+      "exported_symbols": [
+        "AAVEUSDT",
+        "ADAUSDT",
+        "AEROUSDT",
+        "AIXBTUSDT",
+        "ALGOUSDT",
+        "APTUSDT",
+        "ASTERUSDT",
+        "AVAXUSDT",
+        "BNBUSDT",
+        "BONKUSDT",
+        "BTCUSDT",
+        "CAKEUSDT",
+        "COOKIEUSDT",
+        "DOGEUSDT",
+        "ENAUSDT",
+        "ETHUSDT",
+        "FETUSDT",
+        "GMXUSDT",
+        "HBARUSDT",
+        "HEIUSDT",
+        "ICPUSDT",
+        "INJUSDT",
+        "JUPUSDT",
+        "LDOUSDT",
+        "LINKUSDT",
+        "LTCUSDT",
+        "METUSDT",
+        "MORPHOUSDT",
+        "NEARUSDT",
+        "ORCAUSDT",
+        "PENGUUSDT",
+        "PEPEUSDT",
+        "PUMPUSDT",
+        "RAYUSDT",
+        "RENDERUSDT",
+        "SOLUSDT",
+        "STXUSDT",
+        "SUIUSDT",
+        "SUSDT",
+        "SYNUSDT",
+        "SYRUPUSDT",
+        "TAOUSDT",
+        "TRXUSDT",
+        "VIRTUALUSDT",
+        "WIFUSDT",
+        "XLMUSDT",
+        "XRPUSDT",
+        "ZECUSDT"
+      ],
+      "failed_symbols": [],
+      "symbol_errors": {},
+      "symbol_rows": {
+        "AAVEUSDT": 1826,
+        "ADAUSDT": 1826,
+        "AEROUSDT": 148,
+        "AIXBTUSDT": 701,
+        "ALGOUSDT": 1826,
+        "APTUSDT": 1515,
+        "ASTERUSDT": 432,
+        "AVAXUSDT": 1826,
+        "BNBUSDT": 1826,
+        "BONKUSDT": 1093,
+        "BTCUSDT": 1826,
+        "CAKEUSDT": 1826,
+        "COOKIEUSDT": 701,
+        "DOGEUSDT": 1826,
+        "ENAUSDT": 984,
+        "ETHUSDT": 1826,
+        "FETUSDT": 1826,
+        "GMXUSDT": 1529,
+        "HBARUSDT": 1826,
+        "HEIUSDT": 667,
+        "ICPUSDT": 1826,
+        "INJUSDT": 1826,
+        "JUPUSDT": 1046,
+        "LDOUSDT": 1678,
+        "LINKUSDT": 1826,
+        "LTCUSDT": 1826,
+        "METUSDT": 394,
+        "MORPHOUSDT": 435,
+        "NEARUSDT": 1826,
+        "ORCAUSDT": 736,
+        "PENGUUSDT": 725,
+        "PEPEUSDT": 1317,
+        "PUMPUSDT": 457,
+        "RAYUSDT": 1826,
+        "RENDERUSDT": 869,
+        "SOLUSDT": 1826,
+        "STXUSDT": 1826,
+        "SUIUSDT": 1319,
+        "SUSDT": 695,
+        "SYNUSDT": 1389,
+        "SYRUPUSDT": 585,
+        "TAOUSDT": 975,
+        "TRXUSDT": 1826,
+        "VIRTUALUSDT": 610,
+        "WIFUSDT": 1012,
+        "XLMUSDT": 1826,
+        "XRPUSDT": 1826,
+        "ZECUSDT": 1826
+      },
+      "symbol_history": {
+        "AAVEUSDT": {
+          "rows": 1826,
+          "history_start": "2021-12-12T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "ADAUSDT": {
+          "rows": 1826,
+          "history_start": "2021-12-12T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "AEROUSDT": {
+          "rows": 148,
+          "history_start": "2026-07-17T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "AIXBTUSDT": {
+          "rows": 701,
+          "history_start": "2025-01-10T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "ALGOUSDT": {
+          "rows": 1826,
+          "history_start": "2021-12-12T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "APTUSDT": {
+          "rows": 1515,
+          "history_start": "2022-10-19T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "ASTERUSDT": {
+          "rows": 432,
+          "history_start": "2025-10-06T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "AVAXUSDT": {
+          "rows": 1826,
+          "history_start": "2021-12-12T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "BNBUSDT": {
+          "rows": 1826,
+          "history_start": "2021-12-12T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "BONKUSDT": {
+          "rows": 1093,
+          "history_start": "2023-12-15T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "BTCUSDT": {
+          "rows": 1826,
+          "history_start": "2021-12-12T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "CAKEUSDT": {
+          "rows": 1826,
+          "history_start": "2021-12-12T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "COOKIEUSDT": {
+          "rows": 701,
+          "history_start": "2025-01-10T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "DOGEUSDT": {
+          "rows": 1826,
+          "history_start": "2021-12-12T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "ENAUSDT": {
+          "rows": 984,
+          "history_start": "2024-04-02T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "ETHUSDT": {
+          "rows": 1826,
+          "history_start": "2021-12-12T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "FETUSDT": {
+          "rows": 1826,
+          "history_start": "2021-12-12T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "GMXUSDT": {
+          "rows": 1529,
+          "history_start": "2022-10-05T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "HBARUSDT": {
+          "rows": 1826,
+          "history_start": "2021-12-12T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "HEIUSDT": {
+          "rows": 667,
+          "history_start": "2025-02-13T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "ICPUSDT": {
+          "rows": 1826,
+          "history_start": "2021-12-12T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "INJUSDT": {
+          "rows": 1826,
+          "history_start": "2021-12-12T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "JUPUSDT": {
+          "rows": 1046,
+          "history_start": "2024-01-31T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "LDOUSDT": {
+          "rows": 1678,
+          "history_start": "2022-05-09T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "LINKUSDT": {
+          "rows": 1826,
+          "history_start": "2021-12-12T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "LTCUSDT": {
+          "rows": 1826,
+          "history_start": "2021-12-12T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "METUSDT": {
+          "rows": 394,
+          "history_start": "2025-11-13T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "MORPHOUSDT": {
+          "rows": 435,
+          "history_start": "2025-10-03T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "NEARUSDT": {
+          "rows": 1826,
+          "history_start": "2021-12-12T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "ORCAUSDT": {
+          "rows": 736,
+          "history_start": "2024-12-06T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "PENGUUSDT": {
+          "rows": 725,
+          "history_start": "2024-12-17T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "PEPEUSDT": {
+          "rows": 1317,
+          "history_start": "2023-05-05T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "PUMPUSDT": {
+          "rows": 457,
+          "history_start": "2025-09-11T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "RAYUSDT": {
+          "rows": 1826,
+          "history_start": "2021-12-12T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "RENDERUSDT": {
+          "rows": 869,
+          "history_start": "2024-07-26T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "SOLUSDT": {
+          "rows": 1826,
+          "history_start": "2021-12-12T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "STXUSDT": {
+          "rows": 1826,
+          "history_start": "2021-12-12T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "SUIUSDT": {
+          "rows": 1319,
+          "history_start": "2023-05-03T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "SUSDT": {
+          "rows": 695,
+          "history_start": "2025-01-16T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "SYNUSDT": {
+          "rows": 1389,
+          "history_start": "2023-02-22T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "SYRUPUSDT": {
+          "rows": 585,
+          "history_start": "2025-05-06T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "TAOUSDT": {
+          "rows": 975,
+          "history_start": "2024-04-11T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "TRXUSDT": {
+          "rows": 1826,
+          "history_start": "2021-12-12T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "VIRTUALUSDT": {
+          "rows": 610,
+          "history_start": "2025-04-11T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "WIFUSDT": {
+          "rows": 1012,
+          "history_start": "2024-03-05T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "XLMUSDT": {
+          "rows": 1826,
+          "history_start": "2021-12-12T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "XRPUSDT": {
+          "rows": 1826,
+          "history_start": "2021-12-12T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        },
+        "ZECUSDT": {
+          "rows": 1826,
+          "history_start": "2021-12-12T00:00:00.000Z",
+          "history_end": "2026-12-11T23:59:59.999Z"
+        }
+      }
+    },
+    "4h": {
+      "history_days": 90,
+      "symbols_count": 48,
+      "rows": 25920,
+      "history_start": "2026-09-13T04:00:00.000Z",
+      "history_end": "2026-12-12T03:59:59.999Z",
+      "requested_history_start": "2026-09-13T04:00:00.000Z",
+      "requested_history_end": "2026-12-12T03:59:59.999Z",
+      "parts_count": 2,
+      "parts": [
+        {
+          "part": 1,
+          "filename": "4h-part-001.txt",
+          "bytes": 3453979,
+          "rows": 12960,
+          "symbols_count": 24,
+          "symbols": [
+            "AAVEUSDT",
+            "ADAUSDT",
+            "AEROUSDT",
+            "AIXBTUSDT",
+            "ALGOUSDT",
+            "APTUSDT",
+            "ASTERUSDT",
+            "AVAXUSDT",
+            "BNBUSDT",
+            "BONKUSDT",
+            "BTCUSDT",
+            "CAKEUSDT",
+            "COOKIEUSDT",
+            "DOGEUSDT",
+            "ENAUSDT",
+            "ETHUSDT",
+            "FETUSDT",
+            "GMXUSDT",
+            "HBARUSDT",
+            "HEIUSDT",
+            "ICPUSDT",
+            "INJUSDT",
+            "JUPUSDT",
+            "LDOUSDT"
+          ],
+          "sha256": "48694e5cb32dfe367a3b774fa334bc6c5e3082b67f40ab59f69b54f2d1c95a7a",
+          "oversized": false
+        },
+        {
+          "part": 2,
+          "filename": "4h-part-002.txt",
+          "bytes": 3451696,
+          "rows": 12960,
+          "symbols_count": 24,
+          "symbols": [
+            "LINKUSDT",
+            "LTCUSDT",
+            "METUSDT",
+            "MORPHOUSDT",
+            "NEARUSDT",
+            "ORCAUSDT",
+            "PENGUUSDT",
+            "PEPEUSDT",
+            "PUMPUSDT",
+            "RAYUSDT",
+            "RENDERUSDT",
+            "SOLUSDT",
+            "STXUSDT",
+            "SUIUSDT",
+            "SUSDT",
+            "SYNUSDT",
+            "SYRUPUSDT",
+            "TAOUSDT",
+            "TRXUSDT",
+            "VIRTUALUSDT",
+            "WIFUSDT",
+            "XLMUSDT",
+            "XRPUSDT",
+            "ZECUSDT"
+          ],
+          "sha256": "5438c29c21e32da53d7cfd72866c3182b928fe000c860f68d5ae6b95e66d1eac",
+          "oversized": false
+        }
+      ],
+      "requested_symbols": [
+        "AAVEUSDT",
+        "ADAUSDT",
+        "AEROUSDT",
+        "AIXBTUSDT",
+        "ALGOUSDT",
+        "APTUSDT",
+        "ASTERUSDT",
+        "AVAXUSDT",
+        "BNBUSDT",
+        "BONKUSDT",
+        "BTCUSDT",
+        "CAKEUSDT",
+        "COOKIEUSDT",
+        "DOGEUSDT",
+        "ENAUSDT",
+        "ETHUSDT",
+        "FETUSDT",
+        "GMXUSDT",
+        "HBARUSDT",
+        "HEIUSDT",
+        "ICPUSDT",
+        "INJUSDT",
+        "JUPUSDT",
+        "LDOUSDT",
+        "LINKUSDT",
+        "LTCUSDT",
+        "METUSDT",
+        "MORPHOUSDT",
+        "NEARUSDT",
+        "ORCAUSDT",
+        "PENGUUSDT",
+        "PEPEUSDT",
+        "PUMPUSDT",
+        "RAYUSDT",
+        "RENDERUSDT",
+        "SOLUSDT",
+        "STXUSDT",
+        "SUIUSDT",
+        "SUSDT",
+        "SYNUSDT",
+        "SYRUPUSDT",
+        "TAOUSDT",
+        "TRXUSDT",
+        "VIRTUALUSDT",
+        "WIFUSDT",
+        "XLMUSDT",
+        "XRPUSDT",
+        "ZECUSDT"
+      ],
+      "exported_symbols": [
+        "AAVEUSDT",
+        "ADAUSDT",
+        "AEROUSDT",
+        "AIXBTUSDT",
+        "ALGOUSDT",
+        "APTUSDT",
+        "ASTERUSDT",
+        "AVAXUSDT",
+        "BNBUSDT",
+        "BONKUSDT",
+        "BTCUSDT",
+        "CAKEUSDT",
+        "COOKIEUSDT",
+        "DOGEUSDT",
+        "ENAUSDT",
+        "ETHUSDT",
+        "FETUSDT",
+        "GMXUSDT",
+        "HBARUSDT",
+        "HEIUSDT",
+        "ICPUSDT",
+        "INJUSDT",
+        "JUPUSDT",
+        "LDOUSDT",
+        "LINKUSDT",
+        "LTCUSDT",
+        "METUSDT",
+        "MORPHOUSDT",
+        "NEARUSDT",
+        "ORCAUSDT",
+        "PENGUUSDT",
+        "PEPEUSDT",
+        "PUMPUSDT",
+        "RAYUSDT",
+        "RENDERUSDT",
+        "SOLUSDT",
+        "STXUSDT",
+        "SUIUSDT",
+        "SUSDT",
+        "SYNUSDT",
+        "SYRUPUSDT",
+        "TAOUSDT",
+        "TRXUSDT",
+        "VIRTUALUSDT",
+        "WIFUSDT",
+        "XLMUSDT",
+        "XRPUSDT",
+        "ZECUSDT"
+      ],
+      "failed_symbols": [],
+      "symbol_errors": {},
+      "symbol_rows": {
+        "AAVEUSDT": 540,
+        "ADAUSDT": 540,
+        "AEROUSDT": 540,
+        "AIXBTUSDT": 540,
+        "ALGOUSDT": 540,
+        "APTUSDT": 540,
+        "ASTERUSDT": 540,
+        "AVAXUSDT": 540,
+        "BNBUSDT": 540,
+        "BONKUSDT": 540,
+        "BTCUSDT": 540,
+        "CAKEUSDT": 540,
+        "COOKIEUSDT": 540,
+        "DOGEUSDT": 540,
+        "ENAUSDT": 540,
+        "ETHUSDT": 540,
+        "FETUSDT": 540,
+        "GMXUSDT": 540,
+        "HBARUSDT": 540,
+        "HEIUSDT": 540,
+        "ICPUSDT": 540,
+        "INJUSDT": 540,
+        "JUPUSDT": 540,
+        "LDOUSDT": 540,
+        "LINKUSDT": 540,
+        "LTCUSDT": 540,
+        "METUSDT": 540,
+        "MORPHOUSDT": 540,
+        "NEARUSDT": 540,
+        "ORCAUSDT": 540,
+        "PENGUUSDT": 540,
+        "PEPEUSDT": 540,
+        "PUMPUSDT": 540,
+        "RAYUSDT": 540,
+        "RENDERUSDT": 540,
+        "SOLUSDT": 540,
+        "STXUSDT": 540,
+        "SUIUSDT": 540,
+        "SUSDT": 540,
+        "SYNUSDT": 540,
+        "SYRUPUSDT": 540,
+        "TAOUSDT": 540,
+        "TRXUSDT": 540,
+        "VIRTUALUSDT": 540,
+        "WIFUSDT": 540,
+        "XLMUSDT": 540,
+        "XRPUSDT": 540,
+        "ZECUSDT": 540
+      },
+      "symbol_history": {
+        "AAVEUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "ADAUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "AEROUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "AIXBTUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "ALGOUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "APTUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "ASTERUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "AVAXUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "BNBUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "BONKUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "BTCUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "CAKEUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "COOKIEUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "DOGEUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "ENAUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "ETHUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "FETUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "GMXUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "HBARUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "HEIUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "ICPUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "INJUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "JUPUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "LDOUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "LINKUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "LTCUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "METUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "MORPHOUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "NEARUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "ORCAUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "PENGUUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "PEPEUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "PUMPUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "RAYUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "RENDERUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "SOLUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "STXUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "SUIUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "SUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "SYNUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "SYRUPUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "TAOUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "TRXUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "VIRTUALUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "WIFUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "XLMUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "XRPUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        },
+        "ZECUSDT": {
+          "rows": 540,
+          "history_start": "2026-09-13T04:00:00.000Z",
+          "history_end": "2026-12-12T03:59:59.999Z"
+        }
+      }
+    }
+  }
+}
